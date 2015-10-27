@@ -1,4 +1,4 @@
-## Constats and Variable
+## Constants and Variable
 - 상수 : 변경할 수 없다.
 - 변수 : 변경할 수 있다.
 
