@@ -1,3 +1,4 @@
+```
 kafka-topics.sh --create --bootstrap-server 127.0.0.1:9092 --replication-factor 1 --partitions 1 --topic mytopic
 kafka-topics.sh --list --bootstrap-server 127.0.0.1:9092
 kafka-topics.sh --describe --bootstrap-server 127.0.0.1:9092 --topic mytopic
@@ -15,3 +16,4 @@ kafka-consumer-groups.sh --bootstrap-server 127.0.0.1:9092 -describe -group my-c
 kafka-log-dirs.sh --describe --bootstrap-server 127.0.0.1:9092 --topic-list '???'
 
 kafka-console-producer.sh --broker-list 127.0.0.1:9092 --topic mytopic
+```
